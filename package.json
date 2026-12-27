@@ -1,0 +1,56 @@
+{
+  "name": "devtools-id",
+  "version": "1.0.0",
+  "description": "Open-source developer utilities REST API — schema inference, secret scanner, webhook verifier, Indonesian utilities, and more. Runs on Vercel, Docker, and Node.js.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsup src/server.ts --format esm --out-dir dist --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hono/zod-openapi": "^1.1.0",
+    "@scalar/hono-api-reference": "^0.9.0",
+    "fast-json-patch": "^3.1.1",
+    "hono": "^4.6.0",
+    "jmespath": "^0.16.0",
+    "zod": "^4.1.0",
+    "@hono/node-server": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ditthtzyriness/devtools-id.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ditthtzyriness/devtools-id/issues"
+  },
+  "homepage": "https://github.com/Ditthtzyriness/devtools-id",
+  "keywords": [
+    "api",
+    "developer-tools",
+    "devtools",
+    "zod",
+    "typescript",
+    "schema-inference",
+    "openapi",
+    "secret-scanner",
+    "webhook",
+    "indonesia",
+    "holidays",
+    "rupiah",
+    "cron",
+    "hono",
+    "vercel"
+  ]
+}
